@@ -1,6 +1,6 @@
 ## Kevin Silva
 
-**Platform Engineer & SRE** · Kubernetes · OpenShift · Multicluster
+**Platform Engineer & SRE** · Kubernetes · OpenShift · Multicluster  
 Brazil (UTC-3) · Remote · English / Spanish / Portuguese
 
 I've spent the last 10 years running mission-critical payment infrastructure at Fiserv: an on-prem Kubernetes platform behind a POS transaction authorizer serving **500,000+ terminals**, multicluster governance with RHACM, Istio service mesh, GitOps with Argo CD, and AIOps-driven observability with Dynatrace Davis AI.
